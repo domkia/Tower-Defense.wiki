@@ -1,7 +1,0 @@
-* [Home](https://github.com/domkia/Tower-Defense/wiki)
-* [Gameplay](https://github.com/domkia/Tower-Defense/wiki/Gameplay)
-  * [Enemies](https://github.com/domkia/Tower-Defense/wiki/Enemies)
-  * [Towers](https://github.com/domkia/Tower-Defense/wiki/Towers)
-  * [Resources](https://github.com/domkia/Tower-Defense/wiki/Resources)
-  * [Map](https://github.com/domkia/Tower-Defense/wiki/Map)
-  * [Special abilities](https://github.com/domkia/Tower-Defense/wiki/Special-Abilities)
